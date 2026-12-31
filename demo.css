@@ -1,0 +1,25 @@
+#demo-label {
+  position: fixed;
+  right: 14px;
+  bottom: 12px;
+  z-index: 40;
+  padding: 2px 9px;
+  border-radius: 99px;
+  background: #2a2a2a;
+  color: #b4b4b4;
+  font:
+    500 12px/18px 'Geist Variable',
+    system-ui,
+    sans-serif;
+  text-decoration: none;
+}
+#demo-label:hover {
+  color: #fff;
+}
+/* In the side menu beside the name of the project, so that it covers nothing. */
+body:has([data-side='true']) #demo-label {
+  top: 17px;
+  right: auto;
+  bottom: auto;
+  left: 178px;
+}
